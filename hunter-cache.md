@@ -1,0 +1,5 @@
+Directions for uploading binary packages to hunter-cache:
+https://github.com/ruslo/hunter/blob/master/docs/faq/why-binaries-from-server-not-used.rst#uploading-to-server
+
+Current branch for upload of hunter-cache:
+https://github.com/ingenue/hunter/blob/upload.custom.001/examples/custom/001/CMakeLists.txt
